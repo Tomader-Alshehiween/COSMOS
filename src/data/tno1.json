@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "TNO1 Protein"
+    },
+    {
+      "id": "n2",
+      "label": "SYP41 Interaction"
+    },
+    {
+      "id": "n3",
+      "label": "Golgi Network (TGN)"
+    },
+    {
+      "id": "n4",
+      "label": "Salt Tolerance"
+    },
+    {
+      "id": "n5",
+      "label": "Protein Transport"
+    },
+    {
+      "id": "n6",
+      "label": "Vacuole"
+    },
+    {
+      "id": "n7",
+      "label": "Membrane Fusion"
+    },
+    {
+      "id": "n8",
+      "label": "BFA Compartments"
+    },
+    {
+      "id": "n9",
+      "label": "SYP61 Location"
+    },
+    {
+      "id": "n10",
+      "label": "Stress Response"
+    },
+    {
+      "id": "n11",
+      "label": "Membrane-Bound"
+    },
+    {
+      "id": "n12",
+      "label": "SMC Domains"
+    },
+    {
+      "id": "n13",
+      "label": "Arabidopsis"
+    },
+    {
+      "id": "n14",
+      "label": "Vacuolar Proteins"
+    },
+    {
+      "id": "n15",
+      "label": "Secretion"
+    },
+    {
+      "id": "n16",
+      "label": "VHAa1 Colocalization"
+    },
+    {
+      "id": "n17",
+      "label": "E2F Transcription"
+    },
+    {
+      "id": "n18",
+      "label": "Rab & SNAREs"
+    },
+    {
+      "id": "n19",
+      "label": "Fusion Factors"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "interacts with"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "located in"
+    },
+    {
+      "from": "n1",
+      "to": "n3",
+      "label": "localized to"
+    },
+    {
+      "from": "n1",
+      "to": "n4",
+      "label": "involved in"
+    },
+    {
+      "from": "n1",
+      "to": "n5",
+      "label": "regulates"
+    },
+    {
+      "from": "n5",
+      "to": "n6",
+      "label": "targets to"
+    },
+    {
+      "from": "n1",
+      "to": "n6",
+      "label": "affects delivery to"
+    },
+    {
+      "from": "n1",
+      "to": "n7",
+      "label": "essential for"
+    },
+    {
+      "from": "n7",
+      "to": "n3",
+      "label": "affects TGN"
+    },
+    {
+      "from": "n7",
+      "to": "n8",
+      "label": "affects formation"
+    },
+    {
+      "from": "n1",
+      "to": "n9",
+      "label": "influences"
+    },
+    {
+      "from": "n1",
+      "to": "n10",
+      "label": "role in"
+    },
+    {
+      "from": "n1",
+      "to": "n11",
+      "label": "is a"
+    },
+    {
+      "from": "n1",
+      "to": "n12",
+      "label": "contains"
+    },
+    {
+      "from": "n1",
+      "to": "n13",
+      "label": "found in"
+    },
+    {
+      "from": "n5",
+      "to": "n14",
+      "label": "transport of"
+    },
+    {
+      "from": "n1",
+      "to": "n15",
+      "label": "deficiency leads to"
+    },
+    {
+      "from": "n1",
+      "to": "n16",
+      "label": "colocalizes with"
+    },
+    {
+      "from": "n1",
+      "to": "n19",
+      "label": "potential link"
+    }
+  ]
+}

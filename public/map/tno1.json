@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    { "id": "n1",  "label": "TNO1 Protein",            "group": "core",
+      "details": "Membrane-bound TGN protein in Arabidopsis; coordinates Rab/SNARE-mediated trafficking, impacts vacuolar delivery and secretion, contributes to salt-stress tolerance." },
+
+    { "id": "n2",  "label": "SYP41 Interaction",       "group": "interaction",
+      "details": "Physical/functional interaction with TNO1 at the TGN; part of the SYP41–SYP61–VHAa1 trafficking hub." },
+
+    { "id": "n3",  "label": "Golgi Network (TGN)",     "group": "location",
+      "details": "Sub-Golgi hub for sorting/trafficking; influenced by TNO1 via fusion machinery and compartment dynamics." },
+
+    { "id": "n4",  "label": "Salt Tolerance",          "group": "phenotype",
+      "details": "TNO1 function contributes to stress adaptation under salinity through proper trafficking/homeostasis." },
+
+    { "id": "n5",  "label": "Protein Transport",       "group": "process",
+      "details": "General trafficking process regulated by TNO1; includes sorting toward vacuole and secretion." },
+
+    { "id": "n6",  "label": "Vacuole",                 "group": "organelle",
+      "details": "Destination of many cargoes; TNO1 affects delivery/targeting of vacuolar proteins." },
+
+    { "id": "n7",  "label": "Membrane Fusion",         "group": "mechanism",
+      "details": "SNARE/Rab-driven fusion steps coordinated by TNO1 at TGN–endosomal interfaces." },
+
+    { "id": "n8",  "label": "BFA Compartments",        "group": "compartment",
+      "details": "Brefeldin A–induced structures; their formation is affected by TNO1 via trafficking dynamics." },
+
+    { "id": "n9",  "label": "SYP61 Location",          "group": "marker",
+      "details": "Localization/behavior of SYP61 is influenced by TNO1; readout for TGN function." },
+
+    { "id": "n10", "label": "Stress Response",         "group": "phenotype",
+      "details": "Broader cellular response; TNO1 impacts via trafficking/fusion and vacuolar homeostasis." },
+
+    { "id": "n11", "label": "Membrane-Bound",          "group": "property",
+      "details": "TNO1 is membrane-associated, consistent with its role at the TGN." },
+
+    { "id": "n12", "label": "SMC Domains",             "group": "structure",
+      "details": "Structural motifs/domains present in TNO1 that support membrane interactions." },
+
+    { "id": "n13", "label": "Arabidopsis",             "group": "organism",
+      "details": "Model plant in which TNO1 localization and function are characterized." },
+
+    { "id": "n14", "label": "Vacuolar Proteins",       "group": "cargo",
+      "details": "Cargo set whose targeting depends on TNO1-regulated transport." },
+
+    { "id": "n15", "label": "Secretion",               "group": "process",
+      "details": "Secretory output perturbed upon TNO1 deficiency." },
+
+    { "id": "n16", "label": "VHAa1 Colocalization",    "group": "marker",
+      "details": "TNO1 colocalizes with VHAa1, supporting presence at TGN/early endosomal domains." },
+
+    { "id": "n17", "label": "E2F Transcription",       "group": "regulation",
+      "details": "Downstream/related regulatory program potentially linked to trafficking states (contextual)." },
+
+    { "id": "n18", "label": "Rab & SNAREs",            "group": "mechanism",
+      "details": "Core fusion/targeting machinery coordinated by TNO1 at the TGN." },
+
+    { "id": "n19", "label": "Fusion Factors",          "group": "mechanism",
+      "details": "Broader fusion co-factors potentially connected to TNO1 function." }
+  ],
+
+  "edges": [
+    { "from": "n1", "to": "n2",  "label": "interacts with",    "etype": "interaction" },
+    { "from": "n2", "to": "n3",  "label": "located in",        "etype": "localization" },
+    { "from": "n1", "to": "n3",  "label": "localized to",      "etype": "localization" },
+
+    { "from": "n1", "to": "n4",  "label": "involved in",       "etype": "phenotype" },
+    { "from": "n1", "to": "n5",  "label": "regulates",         "etype": "regulation" },
+    { "from": "n5", "to": "n6",  "label": "targets to",        "etype": "transport" },
+    { "from": "n1", "to": "n6",  "label": "affects delivery to","etype": "transport" },
+
+    { "from": "n1", "to": "n7",  "label": "essential for",     "etype": "mechanism" },
+    { "from": "n7", "to": "n3",  "label": "affects TGN",       "etype": "mechanism" },
+    { "from": "n7", "to": "n8",  "label": "affects formation", "etype": "mechanism" },
+
+    { "from": "n1", "to": "n9",  "label": "influences",        "etype": "marker" },
+    { "from": "n1", "to": "n10", "label": "role in",           "etype": "phenotype" },
+    { "from": "n1", "to": "n11", "label": "is a",              "etype": "property" },
+    { "from": "n1", "to": "n12", "label": "contains",          "etype": "structure" },
+    { "from": "n1", "to": "n13", "label": "found in",          "etype": "organism" },
+
+    { "from": "n5", "to": "n14", "label": "transport of",      "etype": "cargo" },
+    { "from": "n1", "to": "n15", "label": "deficiency leads to","etype": "process" },
+    { "from": "n1", "to": "n16", "label": "colocalizes with",  "etype": "marker" },
+
+    { "from": "n1", "to": "n19", "label": "potential link",    "etype": "mechanism" }
+  ],
+
+  "meta": {
+    "palette": {
+      "core": "#3B82F6",
+      "interaction": "#06B6D4",
+      "location": "#F59E0B",
+      "phenotype": "#10B981",
+      "process": "#8B5CF6",
+      "organelle": "#EF4444",
+      "mechanism": "#0EA5E9",
+      "compartment": "#F97316",
+      "marker": "#14B8A6",
+      "property": "#94A3B8",
+      "structure": "#E879F9",
+      "organism": "#A3E635",
+      "cargo": "#F43F5E",
+      "regulation": "#22C55E"
+    },
+    "root": "n1"
+  }
+}
